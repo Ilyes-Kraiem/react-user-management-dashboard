@@ -1,0 +1,47 @@
+.container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 16px;
+  font-family: Arial, sans-serif;
+}
+.title {
+  margin-bottom: 20px;
+  font-size: 32px;
+}
+.status {
+  text-align: center;
+  margin-top: 50px;
+  font-size: 18px;
+}
+.status.error {
+  color: #b00020;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+.card {
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 16px;
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+}
+.name {
+  margin: 0 0 10px 0;
+  font-size: 20px;
+}
+.info {
+  margin: 6px 0;
+  font-size: 14px;
+}
+.link {
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 14px;
+  text-decoration: none;
+}
+.link:hover {
+  text-decoration: underline;
+}
